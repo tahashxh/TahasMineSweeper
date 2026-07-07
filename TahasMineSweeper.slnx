@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TahasMineSweeper/TahasMineSweeper.vcxproj" Id="6c0c54b5-cc67-4a16-ba6c-b1d7223213ca" />
+</Solution>

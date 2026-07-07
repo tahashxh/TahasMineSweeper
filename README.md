@@ -32,15 +32,7 @@ As a finishing touch, I implemented a continuous background music stream featuri
 | **Return to Menu** | `M` Key |
 | **Save & Quit** | `S` Key |
 
-## 📸 Gameplay & Screenshots
 
-*(Drag and drop your gameplay video here)*
-
-### Main Menu
-*(Drag and drop a screenshot of the main menu here)*
-
-### Active Gameplay
-*(Drag and drop a screenshot of the grid in action here)*
 
 ## 🛠️ How to Run / Build
 
@@ -51,7 +43,7 @@ If you want to compile and run this project locally:
 3. This project uses the **Raylib** library. Ensure Raylib is linked in your Visual Studio project properties (Include Directories and Linker Dependencies).
 4. **Important:** The executable requires the external asset files to run. Ensure the following files are in the same directory as your `.cpp` file before compiling:
    * `tile.png`
-   * `font.ttf` and `font2.ttf`
+   * `font2.ttf`
    * `bgm.mp3`
    * `click.wav`, `flag.wav`, `explosion.wav`, `win.wav`
 5. Build and run via the `Local Windows Debugger`.
